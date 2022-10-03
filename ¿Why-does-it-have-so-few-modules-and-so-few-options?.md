@@ -1,0 +1,3 @@
+At the moment kimai is under development and has problems and lack of optimization, but as time goes by while it is updating it will have new things and a variety of options and customizations and more support with useful utilities, but at the moment it does not have much, but it still has some useful and good options.
+
+Also if you find glitches or bugs or whatever let me know at [https://github.com/lbeete/Kimai/issue](https://github.com/lbeete/Kimai/issue)
